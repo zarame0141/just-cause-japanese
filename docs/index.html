@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="JustCause.FusionFix 適用済みの Steam 版『Just Cause』（2006）向け日本語化パッチ。導入方法とゲーム画面を紹介します。">
+  <title>Just Cause 日本語化パッチ</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="frame hero-content">
+      <p class="platform">STEAM / WINDOWS</p>
+      <h1><span>Just Cause</span>日本語化パッチ</h1>
+      <p class="requirement"><strong>JustCause.FusionFix 適用済み</strong>の Steam 英語版向け</p>
+      <p class="summary">メニュー、ミッション、字幕を日本語で。ゲームフォルダに展開して、オフラインで使えます。</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/zarame0141/just-cause-japanese/releases/latest">パッチをダウンロード</a>
+        <a class="secondary" href="#install">導入方法</a>
+      </div>
+    </div>
+  </header>
+  <main class="frame">
+    <section class="intro" aria-labelledby="about">
+      <div>
+        <h2 id="about">『Just Cause』とは</h2>
+        <p>2006 年に発売されたオープンワールド・アクション。工作員リコ・ロドリゲスとなって、カリブ海の島国サン・エスペリートを舞台に独裁政権の打倒を目指します。パラシュートやさまざまな乗り物を使い、島を移動しながら任務を進めます。</p>
+      </div>
+      <div>
+        <h2>日本語化の範囲</h2>
+        <p>メニューと設定、操作説明、ミッションの目標表示、会話字幕を翻訳しています。訳文は PLaMo 3 Translate 2B GGUF と Gemma 4 E4B を使って作成しました。</p>
+      </div>
+    </section>
+    <section aria-labelledby="screens">
+      <h2 id="screens">スクリーンショット</h2>
+      <div class="gallery">
+        <figure><a href="images/title.png"><img src="images/title.png" width="960" height="540" alt="Just Cause のタイトル画面と日本語の開始案内" loading="lazy"></a><figcaption>タイトル画面</figcaption></figure>
+        <figure><a href="images/settings.png"><img src="images/settings.png" width="960" height="540" alt="日本語の全般設定画面。字幕や上下反転を選択できる" loading="lazy"></a><figcaption>全般設定</figcaption></figure>
+        <figure><a href="images/subtitles.png"><img src="images/subtitles.png" width="960" height="540" alt="オープニング映像でメンドーサ政権をめぐるニュースに日本語字幕が表示される" loading="lazy"></a><figcaption>冒頭ムービーの字幕</figcaption></figure>
+        <figure><a href="images/mission.png"><img src="images/mission.png" width="960" height="540" alt="島に降下するリコの横に日本語のミッション目標が出ている" loading="lazy"></a><figcaption>ミッションの目標表示</figcaption></figure>
+      </div>
+    </section>
+    <section id="install" class="install" aria-labelledby="install-title">
+      <h2 id="install-title">導入方法</h2>
+      <p>対象は <strong>Steam 英語版 Build 81984</strong> です。JustCause.FusionFix と同梱の Ultimate ASI Loader 10.1.4 で確認しています。</p>
+      <ol>
+        <li>事前に <a href="https://github.com/ThirteenAG/WidescreenFixesPack/releases/tag/justcause">JustCause.FusionFix</a> を適用します。</li>
+        <li>ゲームを終了し、ZIP 内の <code>scripts</code> と <code>JustCauseJP</code> を <code>JustCause.exe</code> と同じフォルダに展開します。</li>
+        <li>Steam から通常どおり起動します。字幕は「設定 → 全般」でオンにできます。</li>
+      </ol>
+      <p>英語に戻すには、ゲームを終了して <code>scripts/JustCauseJP.asi</code> と <code>JustCauseJP</code> を削除します。</p>
+    </section>
+  </main>
+  <footer class="frame foot">
+    <a href="https://github.com/zarame0141/just-cause-japanese">GitHub リポジトリ</a>
+    <p>非公式のファンパッチです。Just Cause、ロゴおよび掲載画像の権利は各権利者に帰属します。</p>
+  </footer>
+</body>
+</html>
